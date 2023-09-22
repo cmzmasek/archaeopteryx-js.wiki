@@ -1,3 +1,8 @@
+### Version 2.0.3a1 (Date: 2023-09-21)
+
+This version adds improved mouse-over to show all annotations/meta data associated with a tree node. It also contains minor code clean-ups.
+
+
 ### Version 2.0.2a1 (Date: 2023-04-12)
 
 This version is for testing new functions for downloading fasta-formatted molecular sequences, via mouse click on nodes and via download menu.

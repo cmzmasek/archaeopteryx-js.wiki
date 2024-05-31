@@ -1,3 +1,8 @@
+### Version 2.1.0.a1 (Date: 2024-05-30)
+
+This version provides rearranged control buttons and disply of tree name and description.
+
+
 ### Version 2.0.3a2 (Date: 2023-09-22)
 
 This version adds improved mouse-over to show all annotations/meta data associated with a tree node. It also contains minor code clean-ups.

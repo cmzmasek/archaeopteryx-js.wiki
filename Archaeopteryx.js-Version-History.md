@@ -1,6 +1,10 @@
+### Version 2.1.0.a2 (Date: 2024-06-05)
+
+This version provides minor bug fixes and improved reset functions via Esc or Home.
+
 ### Version 2.1.0.a1 (Date: 2024-05-30)
 
-This version provides rearranged control buttons and disply of tree name and description.
+This version provides rearranged control buttons and display of tree name and description.
 
 
 ### Version 2.0.3a2 (Date: 2023-09-22)
